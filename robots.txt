@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://stepanw1sel.github.io/video-ai-toolkit-411/sitemap.xml
